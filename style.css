@@ -42,7 +42,7 @@ body{
 
 .hero-content{
   position:relative;
-  z-index:2;
+  /* z-index:1; */
   max-width:700px;
   padding:20px;
 }
@@ -64,6 +64,7 @@ body{
 
 .hero-sub{
   animation-delay:0.7s;
+  
 }
 
 .hero-desc{
