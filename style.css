@@ -1,0 +1,284 @@
+
+/* Whole Page Styling */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#f8f9fc;
+  color:#333;
+}
+
+/* Hero Section Styling */
+
+.hero{
+  height:100vh;
+
+  /* Background Image Settings */
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+
+  /* Smooth Image Change Effect */
+  transition: background-image 1s ease-in-out;
+
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:#fff;
+}
+
+.overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+  max-width:700px;
+  padding:20px;
+}
+
+.hero-content h1,
+.hero-sub,
+.hero-desc,
+.cta-btn{
+
+  opacity:0;
+  transform:translateY(80px) scale(0.8);
+
+  animation: zoomUp 1s ease forwards;
+}
+
+.hero-content h1{
+  animation-delay:0.3s;
+}
+
+.hero-sub{
+  animation-delay:0.7s;
+}
+
+.hero-desc{
+  animation-delay:1.1s;
+}
+
+.cta-btn{
+  animation-delay:1.5s;
+}
+
+@keyframes zoomUp{
+
+  0%{
+    opacity:0;
+    transform:translateY(80px) scale(0.8);
+  }
+
+  100%{
+    opacity:1;
+    transform:translateY(0) scale(1);
+  }
+}
+
+.cta-btn{
+  display:inline-block;
+  background-color: orange;
+  color:white;
+  margin-top: 30px;
+  padding:20px 60px;
+  border-radius:50px;
+  text-decoration:none;
+  font-weight:normal;
+  transition: 0.3s ease;
+}
+
+.cta-btn:hover{
+   color: black;
+    border: 2px solid black;
+    background: yellow;
+}
+
+
+
+/* About section Styling */
+
+.about{
+  padding:80px 20px; 
+   background: linear-gradient(to top, #73abe663, white);
+
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+.about h2,
+.register-section h2{
+  text-align:center;
+  margin-bottom:40px;
+  font-size:2.5rem;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:#fff;
+  padding:30px;
+  border-radius:25px;
+  box-shadow:0 10px 25px rgba(2,2,2,2.08);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow: none;
+  border: 2px solid black;
+}
+
+/* Form Section Styling */
+
+.register-section{
+  padding:80px 20px;
+  background:#eef2f7e7;
+ 
+}
+
+.form-container{
+  max-width:700px;
+  margin:auto;
+  background:#fff;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.form-group{
+  margin-bottom:20px;
+}
+
+.form-group label{
+  display:block;
+  margin-bottom:8px;
+  font-weight:600;
+}
+
+.form-group input,
+.form-group select{
+  width:100%;
+  padding:14px;
+  border:1px solid #ccc;
+  border-radius:10px;
+  font-size:16px;
+}
+
+.submit-btn{
+  width:100%;
+  padding:15px;
+  background:#111827;
+  color:#fff;
+  border:none;
+  border-radius:10px;
+  font-size:18px;
+  cursor:pointer;
+}
+
+.submit-btn:hover{
+  background:#000;
+}
+
+/* Payment Modal Section Styling */
+
+.payment-modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.7);
+  display:none;
+  justify-content:center;
+  align-items:center;
+}
+
+.payment-box{
+  background:#fff;
+  padding:40px;
+  border-radius:20px;
+  text-align:center;
+  width:90%;
+  max-width:400px;
+}
+
+.payment-box button{
+  margin-top:20px;
+  padding:14px 25px;
+  background:#22c55e;
+  color:#fff;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+/* Responsive the web page Styling Media Query */
+
+
+/* For A Mobile */
+@media(min-width:0px) and (max-width:767px){
+
+  .hero h1{
+    font-size:2.5rem;
+  }
+
+  .about h2,
+  .register-section h2{
+    font-size:2rem;
+  }
+
+  .form-container{
+    padding:25px;
+  }
+}
+
+/* For Tablets */
+@media(min-width:768px) and (max-width:1023px){
+
+  .hero h1{
+    font-size:3rem;
+  }
+
+  .about h2,
+  .register-section h2{
+    font-size:2rem;
+  }
+
+  .form-container{
+    padding:25px;
+  }
+}
+
+/* For Desktops */
+@media(min-width:1024px){
+
+  .hero h1{
+    font-size:3rem;
+  } 
+
+  .about h2,
+  .register-section h2{
+    font-size:2rem;
+  }
+
+  .form-container{
+    padding:25px;
+  }
+}

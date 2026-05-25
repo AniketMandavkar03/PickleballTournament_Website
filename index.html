@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pickleball Tournament 2026</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <header class="hero">
+    
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <h1>Pickleball Championship 2026</h1>
+
+      <p class="hero-sub">
+        Mumbai • 25 June 2026 • Prize Pool ₹2,00,000
+      </p>
+
+      <p class="hero-desc">
+        Experience India's fastest-growing sport with elite players,
+        exciting doubles matches, and championship-level competition.
+      </p>
+     
+
+      <a href="#register" class="cta-btn">
+        Register Now
+      </a>
+    </div>
+  </header>
+
+  <!-- EVENT DETAILS SECTION -->
+  <section class="about">
+    <div class="container">
+      <h2>About The Tournament</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>🏆 Exciting Rewards</h3>
+          <p>Win trophies, medals, and exciting cash prizes.</p>
+        </div>  
+
+        <div class="card">
+          <h3>🎯 Competitive Matches</h3>
+          <p>Singles, doubles, and mixed doubles categories.</p>
+        </div>
+
+        <div class="card">
+          <h3>🔥 All Skill Levels</h3>
+          <p>Beginner, Intermediate, and Advanced divisions available.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTRATION FORM SECTION -->
+  <section class="register-section" id="register">
+
+    <div class="container">
+
+      <div class="form-container">
+        <h2>Tournament Registration</h2>
+
+        <form id="registrationForm">
+
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" name="fullName" required>
+          </div>
+
+          <div class="form-group">
+            <label>Age</label>
+            <input type="number" name="age" required>
+          </div>
+
+          <div class="form-group">
+            <label>Contact Number</label>
+            <input type="tel" name="contact" required>
+          </div>
+
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" name="email" required>
+          </div>
+
+          <div class="form-group">
+            <label>Team / Club Name</label>
+
+            <select name="team" required>
+              <option value="">Select Team</option>
+              <option>Mumbai Smashers</option>
+              <option>Delhi Aces</option>
+              <option>Bangalore Strikers</option>
+              <option>Independent</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Skill Level</label>
+
+            <select name="skill" required>
+              <option value="">Select Skill Level</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Category</label>
+
+            <select name="category" required>
+              <option value="">Select Category</option>
+              <option>Singles</option>
+              <option>Doubles</option>
+              <option>Mixed Doubles</option>
+            </select>
+          </div>
+
+          <!-- DUMMY PAYMENT SECTION-->
+          <button type="button" id="payBtn" class="submit-btn">
+            Pay Now
+          </button>
+
+        </form>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PAYMENT MODAL SECTION -->
+  <div class="payment-modal" id="paymentModal">
+
+    <div class="payment-box">
+      <h2>Dummy Payment Gateway</h2>
+
+      <p>Amount: ₹999</p>
+
+      <button id="successPayment">
+        Complete Payment
+      </button>
+    </div>
+
+  </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
